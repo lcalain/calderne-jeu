@@ -10,7 +10,7 @@ Un jeu d'exploration et de découverte pour Windows, conçu par Alain.
 ## Télécharger et jouer
 
 Le jeu est dans les [**Releases**](../../releases/latest) : télécharger le zip
-(`Calderne-0.14.2-alpha.zip`, 131 Mo). Il n'y a rien à installer.
+(`Calderne-0.15.0-alpha.zip`, 134 Mo). Il n'y a rien à installer.
 Ce qui change d'une version à l'autre est écrit avec chaque version, dans les Releases.
 
 1. Extraire le dossier `Calderne` du zip, où l'on veut (le Bureau, par exemple).
@@ -42,6 +42,8 @@ antiquaire, s'installe dans une anse avec une tente et quelques caisses.
 - **Rebâtir l'Hippocampe**, une épave de sous-marin renflouée, et le lancer à la mer.
 - **Plonger** vers trois lieux engloutis, et en rapporter des photographies sur plaque et des
   curiosités.
+- **Prendre place sous la coupole** de l'Hippocampe : le voir s'enfoncer dans l'anse, dans le
+  faisceau de son fanal, puis refaire surface, l'eau ruisselant sur le verre.
 - **Commercer avec le comptoir**, qui grandit avec vos découvertes — jusqu'à ce que la Couronne
   vous écrive.
 - **Tenir ses registres** : la Carte de l'ancêtre ; le Cartulaire, un registre à rubans — les
@@ -62,6 +64,8 @@ antiquaire, s'installe dans une anse avec une tente et quelques caisses.
 | *L'anse et la côte, vues de l'intérieur de l'île* | *Le défilé qui mène aux Pierres debout* |
 | ![L'autochenille](images/l-autochenille.jpg) | ![Le Cabinet](images/le-cabinet.jpg) |
 | *L'autochenille, garée au pied du mur du domaine* | *Le Cabinet de l'explorateur* |
+| ![Sous la coupole de l'Hippocampe](images/sous-la-coupole.jpg) | ![L'Hippocampe plonge](images/la-plongee.jpg) |
+| *Sous la coupole de l'Hippocampe, dans le faisceau du fanal* | *L'Hippocampe plonge, vu du quai : ses purges soufflent* |
 
 La musique, « Calderne », chante le nom de l'île : à la manière de l'hommage de Ravel et de
 Debussy au nom de Haydn (1909), ses lettres deviennent **do – la – mi – ré – mi – ré – sol – mi**.
