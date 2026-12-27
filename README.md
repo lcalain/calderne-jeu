@@ -38,6 +38,10 @@ froide, venteuse et brumeuse, que personne n'habite. Un comptoir baleinier en a 
 éclat de pierre traversé d'une veine bleue qui ne refroidit jamais. Le dernier des Calderne,
 antiquaire, s'installe dans une anse avec une tente et quelques caisses.
 
+![Une tempête de neige sur l'anse](images/le-blizzard.webp)
+
+*L'hiver austral : une tempête de neige sur le logis, puis sur la jetée de l'anse.*
+
 - **Bâtir** son domaine : les fondations, la façade, la toiture, puis la Tour du manoir.
 - **Rebâtir l'Hippocampe**, une épave de sous-marin renflouée, et le lancer à la mer.
 - **Plonger** vers trois lieux engloutis, et en rapporter des photographies sur plaque et des
@@ -63,9 +67,11 @@ antiquaire, s'installe dans une anse avec une tente et quelques caisses.
 | ![L'île, vue de l'intérieur](images/l-ile.jpg) | ![Le défilé des Pierres debout](images/les-pierres.jpg) |
 | *L'anse et la côte, vues de l'intérieur de l'île* | *Le défilé qui mène aux Pierres debout* |
 | ![L'autochenille](images/l-autochenille.jpg) | ![Le Cabinet](images/le-cabinet.jpg) |
-| *L'autochenille, garée au pied du mur du domaine* | *Le Cabinet de l'explorateur* |
-| ![Sous la coupole de l'Hippocampe](images/sous-la-coupole.jpg) | ![L'Hippocampe plonge](images/la-plongee.jpg) |
-| *Sous la coupole de l'Hippocampe, dans le faisceau du fanal* | *L'Hippocampe plonge, vu du quai : ses purges soufflent* |
+| *L'autochenille et sa remorque, garées au pied du mur du domaine* | *Le Cabinet de l'explorateur* |
+| ![La Salle sans machines](images/la-salle.jpg) | ![Le Champ de verre](images/le-champ-de-verre.jpg) |
+| *La Salle sans machines, vue de son entrée* | *Le Champ de verre, entre ses deux collines* |
+| ![L'épave de l'Orphée](images/l-orphee.jpg) | ![L'Hippocampe plonge](images/la-plongee.jpg) |
+| *L'épave de l'Orphée, vue de la coupole de l'Hippocampe* | *L'Hippocampe plonge, vu du quai : ses purges soufflent* |
 
 La musique, « Calderne », chante le nom de l'île : à la manière de l'hommage de Ravel et de
 Debussy au nom de Haydn (1909), ses lettres deviennent **do – la – mi – ré – mi – ré – sol – mi**.
