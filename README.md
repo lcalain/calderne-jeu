@@ -59,6 +59,10 @@ antiquaire, s'installe dans une anse avec une tente et quelques caisses.
 - **Explorer l'île à pied**, à hauteur d'homme : de l'anse et de la crique jusqu'au bord du
   cratère, et jusque dans les trois lieux de la terre.
 
+![L'autochenille conduite à la main](images/au-volant.webp)
+
+*Au volant de l'autochenille, une petite carte en papier à portée de main.*
+
 | | |
 |:-:|:-:|
 | ![L'anse et le logis](images/l-anse.jpg) | ![La crique et l'Hippocampe](images/la-crique.jpg) |
