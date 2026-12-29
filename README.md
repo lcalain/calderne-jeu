@@ -10,7 +10,7 @@ Un jeu d'exploration et de découverte pour Windows, conçu par Alain.
 ## Télécharger et jouer
 
 Le jeu est dans les [**Releases**](../../releases/latest) : télécharger le zip
-(`Calderne-0.18.0-alpha.zip`, 178 Mo). Il n'y a rien à installer.
+(`Calderne-0.19.0-alpha.zip`, 182 Mo). Il n'y a rien à installer.
 Ce qui change d'une version à l'autre est écrit avec chaque version, dans les Releases.
 
 1. Extraire le dossier `Calderne` du zip, où l'on veut (le Bureau, par exemple).
@@ -53,8 +53,9 @@ antiquaire, s'installe dans une anse avec une tente et quelques caisses.
 - **Tenir ses registres** : la Carte de l'ancêtre ; le Cartulaire, un registre à rubans — les
   archives, les curiosités, le journal de bord, les comptes et la correspondance ; le Cabinet, où
   l'on expose ses trouvailles.
-- **Partir en autochenille** vers les lieux de la terre : les Pierres debout, la Salle sans
-  machines, le Champ de verre.
+- **Conduire l'autochenille** où l'on veut sur l'île, une petite carte en papier à portée de main ;
+  ou la laisser suivre seule sa piste, vers les Pierres debout, la Salle sans machines, le Champ
+  de verre.
 - **Explorer l'île à pied**, à hauteur d'homme : de l'anse et de la crique jusqu'au bord du
   cratère, et jusque dans les trois lieux de la terre.
 
